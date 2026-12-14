@@ -5,11 +5,14 @@
 
 ## How to run
 
-Open your repo on GitHub, then **Code > Codespaces > Create codespace on main**. It opens VS Code in your browser with everything installed. Flask is installed for you the first time. Then **Terminal > Run Task... > Run Flask**; the page opens in a new tab (or click the globe icon on port 3000 in the **Ports** tab). Log in with CIT313 / student.
+Work in VS Code on your own computer. If you haven't yet, do the one-time **Week 1 Computer Setup** in Blackboard (VS Code, Python, Git). Then in VS Code use **File > Open Folder** and open this repo's folder (the one you cloned from GitHub).
 
-To see the member table: `python3 -m flask --app app sql "SELECT * FROM member"`. To start the database over: stop Flask, then **Terminal > Run Task... > Reset Database**.
-
-On your own computer (optional): `pip install -r requirements.txt`, then `flask --app app run --debug --port 3000` and open http://127.0.0.1:3000.
+1. The first time only: **Terminal > Run Task... > Install Flask** (or `py -m pip install -r requirements.txt` on Windows, `python3 -m pip install -r requirements.txt` on a Mac).
+2. Menu **Terminal > Run Task... > Run Flask** (or `py -m flask --app app run --debug --port 3000` on Windows, `python3 -m flask --app app run --debug --port 3000` on a Mac). Leave that terminal open.
+3. Open http://localhost:3000 in your browser. Refresh it to see your edits. Press Ctrl+C in the terminal to stop the server.
+4. Log in with CIT313 / student.
+5. To look at the data: `py -m flask --app app sql "SELECT * FROM member"` (Mac: `python3 -m flask ...`) in a second terminal.
+6. To start the database over: stop Flask (Ctrl+C), then **Terminal > Run Task... > Reset Database**.
 
 ## Questions
 
@@ -24,3 +27,7 @@ On your own computer (optional): `pip install -r requirements.txt`, then `flask 
 ## Sources
 
 (List any websites, videos or AI tools you used and what you used them for.)
+
+## Submitting
+
+In the Source Control panel, write a commit message, **Commit**, then **Sync Changes** (or `git add .`, `git commit -m "message"`, `git push`). Your last push before the deadline is what gets graded.
