@@ -1,0 +1,2 @@
+/* Hide the members content until the user logs in */
+#content { display: none; }
